@@ -17,6 +17,24 @@ Every brief asks for specific shots, wording, length and format. With several pe
 3. **Results:** each item shows its evidence, with the frame and time. When the AI isn't sure, it asks you instead of guessing.
 4. **Fix and export:** approved clips are inserted, the soundtrack is kept, and the new cut is checked again.
 
+## Under the hood
+
+```mermaid
+flowchart TD
+    A["Brief or brand guide (PDF)"] --> B["Checklist<br/>you approve it"]
+    C["Finished video"] --> D["Video analysis<br/>frames, text, metadata"]
+    E["Raw clips (optional)"] --> D
+    B --> F{"Does the video match<br/>each item?"}
+    D --> F
+    F -->|Yes| G["Passed, with evidence"]
+    F -->|Not sure| H["Asks you"]
+    F -->|Missing| I["Searches the raw clips"]
+    I --> J["Smart Repair<br/>inserts the clips you approve"]
+    J --> K["New cut, checked again"]
+```
+
+Details are in the [architecture notes](docs/ARCHITECTURE.md).
+
 ## Results on real footage
 
 Tested so far on short vertical videos from three real food and café campaigns:
