@@ -1,21 +1,25 @@
 # CutGuard AI — Every edit. Verified.
 
-CutGuard AI checks a creator's finished reel against the brand's guide before it gets posted. If a required shot is missing, it looks for it in the raw footage and builds a corrected reel.
+**The brief said ten things. Did the final cut deliver all ten?**
+
+CutGuard AI is quality control for video. Give it the brief and the finished cut. It spots what's missing, finds it in your raw footage and edits it back in.
+
+**Made for** agencies, brand teams, studios, editors and content creators: anyone who has to deliver video that matches a brief.
 
 ## Why I built it
 
-Brand guides ask for specific shots, wording, length and format. It is easy to miss one in the edit and only hear about it from the client. CutGuard catches that first.
+Every brief asks for specific shots, wording, length and format. With several people and versions involved, it is easy to miss one and only hear about it from the client. CutGuard catches it first.
 
 ## How it works
 
-1. **Upload** the brand guide (PDF), the finished reel and, optionally, the raw clips.
-2. **Checklist:** CutGuard turns the guide into a checklist, and the creator approves it.
-3. **Results:** each item shows its evidence, with the frame and time. When the AI isn't sure, it asks the creator instead of guessing.
-4. **Fix and export:** approved clips are inserted, the soundtrack is kept, and the new reel is checked again.
+1. **Upload** the brief or brand guide (PDF), the finished video and, optionally, the raw clips.
+2. **Checklist:** CutGuard turns the brief into a checklist, and you approve it.
+3. **Results:** each item shows its evidence, with the frame and time. When the AI isn't sure, it asks you instead of guessing.
+4. **Fix and export:** approved clips are inserted, the soundtrack is kept, and the new cut is checked again.
 
 ## Results on real footage
 
-Measured on three real food and café campaigns:
+Tested so far on short vertical videos from three real food and café campaigns:
 
 - With CLIP alone, 12 of 12 missing items were recovered from the right raw clip.
 - Two of the three repaired reels passed their whole checklist, one of them with the optional AI double-check. The third passed 8 of 10 items.
