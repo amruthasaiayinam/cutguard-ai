@@ -1,0 +1,13 @@
+app = "cutguard-ai-worker-REPLACE"
+primary_region = "iad"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[processes]
+  worker = "python worker.py"
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 4
+  memory_mb = 4096

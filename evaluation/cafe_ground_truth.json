@@ -1,0 +1,269 @@
+{
+ "_about": "Hand-labelled from 0.5 s contact sheets of the creator's real footage on 2026-12-10. Used ONLY to measure retrieval accuracy; product code never reads this file.",
+ "reel": "storage/revision_eab9b70c25a48525.mov",
+ "libraries": {
+  "cafe_campaign": [
+   "storage/original_1a53c5e027f2a41e.mov",
+   "storage/original_e61bb268b1c6e230.mov",
+   "storage/original_477f9860bf3e3d69.mov"
+  ],
+  "cafe_shots": [
+   "~/gallery/IMG_4101.mov",
+   "~/gallery/IMG_4102.mov",
+   "~/gallery/IMG_4103.mov",
+   "~/gallery/IMG_4104.mov"
+  ]
+ },
+ "names": {
+  "original_1a53c5e027f2a41e.mov": "1210(1).mov",
+  "original_e61bb268b1c6e230.mov": "1210(2).mov",
+  "original_477f9860bf3e3d69.mov": "1210(3).mov"
+ },
+ "requirements": [
+  {
+   "id": "R001",
+   "type": "text_presence",
+   "description": "Campaign tagline displayed",
+   "target": "Sweet Coffee. Sweet Moments.",
+   "in_reel": false,
+   "truth": {
+    "cafe_campaign": [],
+    "cafe_shots": [
+     [
+      "IMG_4101.mov",
+      2.0,
+      2.6
+     ],
+     [
+      "IMG_4102.mov",
+      0.0,
+      0.5
+     ]
+    ]
+   },
+   "parsed": {
+    "type": "text_presence",
+    "target": "Sweet Coffee. Sweet Moments.",
+    "parameters": {}
+   }
+  },
+  {
+   "id": "R002",
+   "type": "preparation_activity",
+   "description": "Fresh strawberry preparation - cutting",
+   "in_reel": false,
+   "truth": {
+    "cafe_campaign": [],
+    "cafe_shots": [
+     [
+      "IMG_4102.mov",
+      0.5,
+      1.5
+     ]
+    ]
+   },
+   "parsed": {
+    "type": "visual_presence",
+    "target": "Fresh strawberries being cut",
+    "parameters": {}
+   }
+  },
+  {
+   "id": "R003",
+   "type": "preparation_activity",
+   "description": "Fresh strawberry preparation - cooking",
+   "in_reel": false,
+   "truth": {
+    "cafe_campaign": [],
+    "cafe_shots": [
+     [
+      "IMG_4102.mov",
+      1.5,
+      2.5
+     ]
+    ]
+   },
+   "parsed": {
+    "type": "visual_presence",
+    "target": "Strawberries being prepared",
+    "parameters": {}
+   }
+  },
+  {
+   "id": "R004",
+   "type": "preparation_activity",
+   "description": "Iced matcha preparation",
+   "in_reel": true,
+   "truth": {
+    "cafe_campaign": [
+     [
+      "1210(1).mov",
+      1.5,
+      2.0
+     ]
+    ],
+    "cafe_shots": [
+     [
+      "IMG_4103.mov",
+      4.0,
+      4.5
+     ]
+    ]
+   },
+   "parsed": {
+    "type": "visual_presence",
+    "target": "Green iced matcha being mixed",
+    "parameters": {}
+   }
+  },
+  {
+   "id": "R005",
+   "type": "preparation_activity",
+   "description": "Coffee preparation",
+   "in_reel": true,
+   "truth": {
+    "cafe_campaign": [
+     [
+      "1210(1).mov",
+      3.5,
+      4.5
+     ]
+    ],
+    "cafe_shots": [
+     [
+      "IMG_4103.mov",
+      6.0,
+      6.9
+     ]
+    ]
+   },
+   "parsed": {
+    "type": "visual_presence",
+    "target": "Coffee machine dispensing coffee",
+    "parameters": {}
+   }
+  },
+  {
+   "id": "R006",
+   "type": "visual_presence",
+   "description": "Finished strawberry waffle",
+   "in_reel": true,
+   "truth": {
+    "cafe_campaign": [
+     [
+      "1210(3).mov",
+      0.0,
+      1.0
+     ]
+    ],
+    "cafe_shots": [
+     [
+      "IMG_4104.mov",
+      5.5,
+      8.0
+     ]
+    ]
+   },
+   "parsed": {
+    "type": "visual_presence",
+    "target": "Plated strawberry waffle",
+    "parameters": {}
+   }
+  },
+  {
+   "id": "R007",
+   "type": "opening_content",
+   "description": "Café introduction",
+   "parameters": {
+    "window_seconds": 3
+   },
+   "in_reel": true,
+   "truth": {
+    "cafe_campaign": [],
+    "cafe_shots": [
+     [
+      "IMG_4101.mov",
+      0.0,
+      1.5
+     ]
+    ]
+   },
+   "parsed": {
+    "type": "opening_content",
+    "target": "Café atmosphere",
+    "parameters": {
+     "window_seconds": 3.0
+    }
+   }
+  }
+ ],
+ "note_parsed": "parsed = the checklist exactly as CutGuard's guide parser produced it for the real campaign (outputs/cutguard_report.json, 11 Dec 00:12 UTC)",
+ "reel_truth": {
+  "original": {
+   "R002": [],
+   "R003": [],
+   "R004": [
+    [
+     6.0,
+     6.7
+    ]
+   ],
+   "R005": [
+    [
+     8.2,
+     8.7
+    ]
+   ],
+   "R006": [
+    [
+     14.8,
+     16.9
+    ]
+   ],
+   "R007": [
+    [
+     0.0,
+     1.7
+    ]
+   ]
+  },
+  "fixed": {
+   "R002": [
+    [
+     6.8,
+     7.4
+    ]
+   ],
+   "R003": [
+    [
+     7.3,
+     8.4
+    ]
+   ],
+   "R004": [
+    [
+     8.4,
+     9.0
+    ]
+   ],
+   "R005": [
+    [
+     10.6,
+     11.1
+    ]
+   ],
+   "R006": [
+    [
+     17.2,
+     19.3
+    ]
+   ],
+   "R007": [
+    [
+     0.0,
+     1.7
+    ]
+   ]
+  }
+ }
+}

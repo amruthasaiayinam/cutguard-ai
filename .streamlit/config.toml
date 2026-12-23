@@ -1,0 +1,22 @@
+[browser]
+# Avoid writing Streamlit's telemetry machine ID under the sandboxed home directory.
+gatherUsageStats = false
+
+[server]
+# The macOS FSEvents watcher is unavailable in this sandbox and was crashing
+# callbacks behind the upload WebSocket. Polling keeps reruns reliable.
+fileWatcherType = "poll"
+maxUploadSize = 512
+headless = true
+
+[client]
+# Creators see the app only: no Streamlit "Deploy" button or developer menu.
+toolbarMode = "viewer"
+showErrorDetails = "none"
+
+[theme]
+base = "dark"
+primaryColor = "#ad8cff"
+backgroundColor = "#0f0f13"
+secondaryBackgroundColor = "#17161c"
+textColor = "#f4f1f8"

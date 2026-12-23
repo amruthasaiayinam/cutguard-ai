@@ -1,0 +1,19 @@
+streamlit>=1.50
+pydantic>=2.8
+python-dotenv>=1.0
+openai>=1.0
+PyMuPDF>=1.24
+# Headless build: CutGuard never opens OpenCV windows, and EasyOCR already
+# depends on the headless package (two OpenCV builds in one env conflict).
+opencv-python-headless>=4.10
+numpy>=1.26
+Pillow>=10.4
+easyocr>=1.7
+torch>=2.3
+torchvision>=0.18
+transformers>=4.45
+huggingface_hub>=0.24
+pytest>=8.3
+supabase>=2.10
+boto3>=1.35
+imageio-ffmpeg>=0.6
